@@ -1,28 +1,28 @@
 class Nimon < Formula
   desc "Drive a real browser through a feature or a fix and record it to mp4 or gif"
   homepage "https://github.com/nimling/nimonstrate"
-  version "1.0.22"
+  version "1.0.23"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nimling/nimonstrate/releases/download/v1.0.22/nimon-darwin-arm64.tar.gz"
-      sha256 "fa1e706e290bd70d730ac3f1836fac0f32c6fcd3435e23f88cc1536ae90ca4a7"
+      url "https://github.com/nimling/nimonstrate/releases/download/v1.0.23/nimon-darwin-arm64.tar.gz"
+      sha256 "a39fdf00c8ded8a400d5e563eb11b0fb72ce94234d37328366308cbd6f24924b"
     end
     on_intel do
-      url "https://github.com/nimling/nimonstrate/releases/download/v1.0.22/nimon-darwin-amd64.tar.gz"
-      sha256 "4750a901adeb782ba3da822f90a3ecd42ad5da53d2d9ac8b79f6ad4c1e6c7f87"
+      url "https://github.com/nimling/nimonstrate/releases/download/v1.0.23/nimon-darwin-amd64.tar.gz"
+      sha256 "8d6ba6c49e519606c657e8742aa56a14f9612d1bf3acc3eeed044b3bdf216003"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nimling/nimonstrate/releases/download/v1.0.22/nimon-linux-arm64.tar.gz"
-      sha256 "9c6c0397c56025ec1964e77bbd15945d9e6948a3e0ee463f6f2b5d0eccc63b90"
+      url "https://github.com/nimling/nimonstrate/releases/download/v1.0.23/nimon-linux-arm64.tar.gz"
+      sha256 "9505b3880240ccb6dcfc165181f2db92bff8e3521b1c2630064e68e795e4b8d2"
     end
     on_intel do
-      url "https://github.com/nimling/nimonstrate/releases/download/v1.0.22/nimon-linux-amd64.tar.gz"
-      sha256 "83c77365f9ec6516458deed18cc93fac11c2f6e3a7c6738a16ed85bc984b47b1"
+      url "https://github.com/nimling/nimonstrate/releases/download/v1.0.23/nimon-linux-amd64.tar.gz"
+      sha256 "8a0cac68d2a7747f4e5cb3b99a8c7b68e48b80ec62f3982aff5bad9d209e3c16"
     end
   end
 
